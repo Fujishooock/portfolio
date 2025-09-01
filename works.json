@@ -1,0 +1,18 @@
+[
+  {
+    "theme": "games",
+    "title": "Block Breaker",
+    "href": "works/breakout/index.html",
+    "thumb": "thumbs/breakout.svg",
+    "created": "2025-08-23",
+    "updated": "2025-09-02"
+  },
+  {
+    "theme": "viz",
+    "title": "Fireworks Visual",
+    "href": "works/fireworks/index.html",
+    "thumb": "thumbs/fireworks.svg",
+    "created": "2025-08-27",
+    "updated": "2025-08-27"
+  }
+]

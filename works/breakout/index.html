@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Block Breaker</title>
+  <style>
+    html,body{height:100%;margin:0}
+    body{background:#000;overflow:hidden}
+    #wrap{position:fixed;inset:0;touch-action:none}
+    #hud{position:fixed;left:12px;top:10px;color:#9ecbff;font-family:ui-sans-serif,system-ui,Segoe UI,Helvetica,Arial;font-size:14px}
+    #back{position:fixed;left:12px;bottom:12px;color:#9ecbff;text-decoration:none;font-family:ui-sans-serif,system-ui,Segoe UI,Helvetica,Arial}
+  </style>
+</head>
+<body>
+  <div id="wrap"></div>
+  <div id="hud">マウスor指でパドル操作</div>
+  <a id="back" href="../../gallery.html?t=games">← ギャラリーへ戻る</a>
+  <script>
+    let W=10,H=10; 
+    function resizeToWrap(){
+      const r=document.getElementById('wrap').getBoundingClientRect();
+      W=Math.floor(r.width); H=Math.floor(r.height);
+      if (window._cnv) resizeCanvas(W,H);
+    }
+    window.addEventListener('resize', resizeToWrap);
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.3/lib/p5.min.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
